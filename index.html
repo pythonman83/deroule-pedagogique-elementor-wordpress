@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Déroulé pédagogique - Cours Elementor & WordPress - MODE 83 - Formation Community Manager">
+    <meta name="author" content="Jean-Claude Lugo - MODE 83">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <title>Déroulé Pédagogique — Elementor & WordPress | MODE 83</title>
+    <style>
+        :root{--primary:#1a1a2e;--secondary:#16213e;--accent:#e94560;--accent-light:#ff6b81;--gold:#f0c040;--gold-light:#ffe066;--teal:#0f9b8e;--teal-light:#14d4c4;--purple:#6c5ce7;--purple-light:#a29bfe;--bg-dark:#0a0a1a;--bg-card:#12122a;--bg-card-hover:#1a1a3e;--text-primary:#e8e8f0;--text-secondary:#9898b0;--text-muted:#6868a0;--border-color:rgba(233,69,96,.15);--glass-bg:rgba(26,26,46,.85);--glass-border:rgba(233,69,96,.2);--shadow-glow:0 0 30px rgba(233,69,96,.1);--radius:16px;--radius-sm:10px;--transition:all .4s cubic-bezier(.25,.46,.45,.94)}
+        ::-webkit-scrollbar{width:14px;height:14px}::-webkit-scrollbar-track{background:var(--bg-dark);border-left:1px solid var(--border-color)}::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--accent),var(--purple),var(--teal));border-radius:10px;border:3px solid var(--bg-dark)}::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--accent-light),var(--purple-light),var(--teal-light))}::-webkit-scrollbar-corner{background:var(--bg-dark)}
+        *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{font-family:'Source Sans 3',sans-serif;background:var(--bg-dark);color:var(--text-primary);line-height:1.75;font-size:16px;overflow-x:hidden}
+        .bg-particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;background:radial-gradient(ellipse at 20% 50%,rgba(233,69,96,.08) 0%,transparent 50%),radial-gradient(ellipse at 80% 20%,rgba(108,92,231,.06) 0%,transparent 50%),radial-gradient(ellipse at 50% 80%,rgba(15,155,142,.05) 0%,transparent 50%),var(--bg-dark)}
+        .bg-grid{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;background-image:linear-gradient(rgba(233,69,96,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(233,69,96,.03) 1px,transparent 1px);background-size:60px 60px}
+        h1,h2,h3,h4,h5,h6{font-family:'Playfair Display',serif;font-weight:700;line-height:1.3}h1{font-size:clamp(2rem,5vw,3.5rem)}h2{font-size:clamp(1.6rem,3.5vw,2.4rem)}h3{font-size:clamp(1.3rem,2.5vw,1.7rem)}h4{font-size:clamp(1.1rem,2vw,1.35rem)}code,.code{font-family:'JetBrains Mono',monospace;font-size:.9em}p{font-size:1.1rem}
+        .navbar-custom{background:linear-gradient(135deg,rgba(5,30,52,.97),rgba(8,51,68,.97),rgba(10,38,60,.97));backdrop-filter:blur(24px);border-bottom:1px solid rgba(14,165,165,.25);padding:.6rem 0;transition:var(--transition);box-shadow:0 2px 20px rgba(14,165,165,.08)}.navbar-custom.scrolled{box-shadow:0 4px 30px rgba(14,165,165,.15),0 4px 30px rgba(0,0,0,.4);border-bottom-color:rgba(14,165,165,.35)}.navbar-brand-custom{font-family:'Playfair Display',serif;font-weight:800;font-size:1.5rem;color:var(--text-primary)!important}.navbar-brand-custom span{color:var(--accent)}.nav-link-custom{color:var(--text-secondary)!important;font-weight:500;font-size:1rem;padding:.5rem .7rem!important;border-radius:var(--radius-sm);transition:var(--transition)}.nav-link-custom:hover,.nav-link-custom.active{color:var(--accent)!important;background:rgba(233,69,96,.1)}
+        .hero{min-height:100vh;display:flex;align-items:center;position:relative;padding:120px 0 80px}.hero::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(233,69,96,.12) 0%,transparent 70%);border-radius:50%;animation:pulse-glow 4s ease-in-out infinite}@keyframes pulse-glow{0%,100%{transform:translate(-50%,-50%) scale(1);opacity:.5}50%{transform:translate(-50%,-50%) scale(1.2);opacity:1}}.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(233,69,96,.12);border:1px solid rgba(233,69,96,.25);padding:8px 20px;border-radius:50px;font-size:1.1rem;font-weight:600;color:var(--accent-light);margin-bottom:1.5rem;animation:fadeInUp .8s ease-out}.hero h1{font-weight:900;margin-bottom:1.2rem;animation:fadeInUp .8s ease-out .1s both}.hero h1 .gradient-text{background:linear-gradient(135deg,var(--accent),var(--purple-light),var(--teal-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.hero-desc{font-size:1.15rem;color:var(--text-secondary);max-width:700px;animation:fadeInUp .8s ease-out .2s both}.hero-stats{display:flex;gap:2rem;margin-top:2.5rem;animation:fadeInUp .8s ease-out .3s both}.hero-stat{text-align:center}.hero-stat-number{font-family:'Playfair Display',serif;font-size:2rem;font-weight:800;color:var(--accent)}.hero-stat-label{font-size:.8rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px}@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+        .progress-global{position:fixed;top:0;left:0;width:0%;height:3px;background:linear-gradient(90deg,var(--accent),var(--purple),var(--teal));z-index:9999;transition:width .2s ease}
+        .toc-sidebar{position:fixed;top:50%;right:20px;transform:translateY(-50%);z-index:100;display:flex;flex-direction:column;gap:6px}.toc-dot{width:12px;height:12px;border-radius:50%;background:var(--bg-card);border:2px solid var(--text-muted);cursor:pointer;transition:var(--transition);position:relative}.toc-dot:hover,.toc-dot.active{background:var(--accent);border-color:var(--accent);transform:scale(1.3)}.toc-dot .toc-tooltip{position:absolute;right:24px;top:50%;transform:translateY(-50%);background:var(--bg-card);border:1px solid var(--glass-border);padding:6px 14px;border-radius:8px;font-size:.75rem;white-space:nowrap;opacity:0;pointer-events:none;transition:var(--transition);color:var(--text-primary)}.toc-dot:hover .toc-tooltip{opacity:1}
+        .module-section{padding:60px 0;position:relative}.module-header{display:flex;align-items:center;gap:1rem;margin-bottom:2rem;padding-bottom:1rem;border-bottom:2px solid var(--border-color)}.module-number{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:16px;font-family:'Playfair Display',serif;font-weight:800;font-size:1.4rem;flex-shrink:0}.module-number.red{background:linear-gradient(135deg,var(--accent),#c0392b);color:#fff}.module-number.purple{background:linear-gradient(135deg,var(--purple),#5b4cc4);color:#fff}.module-number.teal{background:linear-gradient(135deg,var(--teal),#0d7d73);color:#fff}.module-number.gold{background:linear-gradient(135deg,var(--gold),#d4a017);color:#1a1a2e}
+        .card-glass{background:var(--glass-bg);backdrop-filter:blur(10px);border:1px solid var(--glass-border);border-radius:var(--radius);padding:2rem;margin-bottom:1.5rem;transition:var(--transition)}.card-glass:hover{border-color:rgba(233,69,96,.35);box-shadow:var(--shadow-glow);transform:translateY(-2px)}.card-glass h4{color:var(--accent-light);margin-bottom:1rem;display:flex;align-items:center;gap:.5rem}
+        .step-list{counter-reset:step-counter;padding:0;list-style:none}.step-item{counter-increment:step-counter;position:relative;padding:1.2rem 1.2rem 1.2rem 4rem;margin-bottom:.8rem;background:rgba(255,255,255,.02);border-radius:var(--radius-sm);border-left:3px solid var(--accent);transition:var(--transition)}.step-item:hover{background:rgba(233,69,96,.05)}.step-item::before{content:counter(step-counter);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:30px;height:30px;background:var(--accent);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem}.step-item strong{color:var(--gold-light)}
+        .info-box{padding:1.2rem 1.5rem;border-radius:var(--radius-sm);margin:1.2rem 0;display:flex;gap:.8rem;align-items:flex-start}.info-box i{font-size:1.3rem;flex-shrink:0;margin-top:2px}.info-box.tip{background:rgba(15,155,142,.1);border:1px solid rgba(15,155,142,.25)}.info-box.tip i{color:var(--teal-light)}.info-box.warning{background:rgba(240,192,64,.08);border:1px solid rgba(240,192,64,.25)}.info-box.warning i{color:var(--gold)}.info-box.danger{background:rgba(233,69,96,.08);border:1px solid rgba(233,69,96,.25)}.info-box.danger i{color:var(--accent)}.info-box.info{background:rgba(108,92,231,.08);border:1px solid rgba(108,92,231,.25)}.info-box.info i{color:var(--purple-light)}
+        .toc-main{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}.toc-card{background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:var(--radius);padding:1.2rem 1.5rem;cursor:pointer;transition:var(--transition);display:flex;align-items:center;gap:1rem;text-decoration:none!important;color:var(--text-primary)!important}.toc-card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:var(--shadow-glow)}.toc-card .toc-icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}.toc-card .toc-time{font-size:.75rem;color:var(--text-muted)}.toc-card h5{font-family:'Source Sans 3',sans-serif;font-size:.95rem;font-weight:600;margin-bottom:2px}
+        .pause-card{background:linear-gradient(135deg,rgba(240,192,64,.06),rgba(233,69,96,.04));border:1px dashed rgba(240,192,64,.35);border-radius:var(--radius);padding:1.5rem 2rem;margin:2rem 0;text-align:center;position:relative;overflow:hidden}.pause-card::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(45deg,transparent,transparent 10px,rgba(240,192,64,.02) 10px,rgba(240,192,64,.02) 20px)}.pause-card .pause-icon{font-size:2rem;margin-bottom:.5rem}.pause-card h4{color:var(--gold)!important;justify-content:center;font-size:1.2rem}.pause-card p{color:var(--text-muted);font-size:.95rem;margin:0;position:relative}
+        .objectif-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(15,155,142,.1);border:1px solid rgba(15,155,142,.25);padding:6px 14px;border-radius:50px;font-size:.88rem;color:var(--teal-light);margin:4px}
+        .methode-tag{display:inline-flex;align-items:center;gap:4px;padding:4px 12px;border-radius:6px;font-size:.8rem;font-weight:600;margin:3px}.methode-tag.expositive{background:rgba(233,69,96,.12);color:var(--accent-light)}.methode-tag.demonstrative{background:rgba(108,92,231,.12);color:var(--purple-light)}.methode-tag.active{background:rgba(15,155,142,.12);color:var(--teal-light)}.methode-tag.interrogative{background:rgba(240,192,64,.12);color:var(--gold)}
+        .checklist{list-style:none;padding:0}.checklist li{padding:.6rem 0 .6rem 2.2rem;position:relative;border-bottom:1px solid rgba(255,255,255,.03);cursor:pointer;transition:var(--transition)}.checklist li:hover{background:rgba(255,255,255,.02)}.checklist li::before{content:'';position:absolute;left:0;top:50%;transform:translateY(-50%);width:20px;height:20px;border:2px solid var(--text-muted);border-radius:4px;transition:var(--transition)}.checklist li.checked::before{background:var(--teal);border-color:var(--teal)}.checklist li.checked::after{content:'✓';position:absolute;left:4px;top:50%;transform:translateY(-50%);color:#fff;font-size:.75rem;font-weight:700}.checklist li.checked{color:var(--text-muted);text-decoration:line-through}
+        .exercice-card{background:linear-gradient(135deg,rgba(108,92,231,.08),rgba(15,155,142,.05));border:1px solid rgba(108,92,231,.2);border-radius:var(--radius);padding:2rem;margin:1.5rem 0;position:relative;overflow:hidden}.exercice-card::before{content:'PRATIQUE';position:absolute;top:12px;right:-30px;background:var(--purple);color:#fff;font-size:.65rem;font-weight:700;letter-spacing:1px;padding:4px 40px;transform:rotate(45deg)}.exercice-card h4{color:var(--purple-light)!important}
+        .table-custom{width:100%;border-collapse:separate;border-spacing:0;border-radius:var(--radius-sm);overflow:hidden;margin:1rem 0}.table-custom thead th{background:rgba(233,69,96,.12);color:var(--accent-light);font-weight:600;padding:.8rem 1rem;font-size:.88rem;text-transform:uppercase;letter-spacing:.5px;border-bottom:2px solid var(--accent)}.table-custom tbody td{padding:.7rem 1rem;border-bottom:1px solid rgba(255,255,255,.04);font-size:.92rem;color:var(--text-secondary)}.table-custom tbody tr:hover{background:rgba(233,69,96,.04)}
+        kbd{background:linear-gradient(180deg,#2a2a4a,#1a1a3a);border:1px solid rgba(255,255,255,.1);border-radius:5px;padding:2px 8px;font-size:.82em;font-family:'JetBrains Mono',monospace;color:var(--gold-light);box-shadow:0 2px 0 rgba(0,0,0,.3)}
+        .live-clock-widget{background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:var(--radius);padding:1.5rem;text-align:center;position:sticky;top:80px}.live-clock-display{font-family:'JetBrains Mono',monospace;font-size:2.8rem;font-weight:600;color:var(--accent);letter-spacing:4px}.live-clock-label{font-size:.8rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:2px;margin-bottom:.5rem}.next-break-info{margin-top:.8rem;padding:.6rem;background:rgba(240,192,64,.08);border:1px solid rgba(240,192,64,.2);border-radius:8px}.next-break-info .label{font-size:.75rem;color:var(--text-muted);text-transform:uppercase}.next-break-info .value{font-family:'JetBrains Mono',monospace;font-size:1.1rem;color:var(--gold);font-weight:600}.break-status{margin-top:.5rem;font-size:.8rem;padding:4px 12px;border-radius:50px;display:inline-block}.break-status.active-brk{background:rgba(15,155,142,.15);color:var(--teal-light)}.break-status.upcoming{background:rgba(240,192,64,.1);color:var(--gold)}.break-status.ended{background:rgba(233,69,96,.1);color:var(--accent-light)}
+        .pause-modal-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(10,10,26,.92);backdrop-filter:blur(20px);z-index:20000;display:none;align-items:center;justify-content:center}.pause-modal-overlay.active{display:flex}.pause-modal{background:linear-gradient(135deg,var(--primary),var(--secondary));border:2px solid var(--gold);border-radius:24px;padding:3rem 4rem;text-align:center;max-width:520px;width:90%;box-shadow:0 0 60px rgba(240,192,64,.2),0 0 120px rgba(233,69,96,.1);animation:modalAppear .5s cubic-bezier(.34,1.56,.64,1);position:relative;overflow:hidden}.pause-modal::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:conic-gradient(from 0deg,transparent,rgba(240,192,64,.05),transparent,rgba(233,69,96,.05),transparent);animation:rotate-bg 8s linear infinite}@keyframes rotate-bg{to{transform:rotate(360deg)}}@keyframes modalAppear{from{opacity:0;transform:scale(.8) translateY(30px)}to{opacity:1;transform:scale(1) translateY(0)}}.pause-modal-icon{font-size:4rem;margin-bottom:1rem;position:relative;z-index:1;animation:bounce-icon 2s ease-in-out infinite}@keyframes bounce-icon{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}.pause-modal h2{color:var(--gold)!important;margin-bottom:.5rem;position:relative;z-index:1}.pause-modal .pause-duration{font-family:'JetBrains Mono',monospace;font-size:1.8rem;color:var(--accent-light);font-weight:700;margin:1rem 0;position:relative;z-index:1}.pause-modal .pause-time-range{color:var(--text-secondary);font-size:1.05rem;position:relative;z-index:1}.pause-modal .close-btn{margin-top:1.5rem;padding:10px 30px;background:linear-gradient(135deg,var(--gold),#d4a017);border:none;border-radius:50px;color:var(--primary);font-weight:700;font-size:1rem;cursor:pointer;transition:var(--transition);position:relative;z-index:1}.pause-modal .close-btn:hover{transform:translateY(-2px);box-shadow:0 4px 20px rgba(240,192,64,.4)}
+        .conclusion-card{background:linear-gradient(135deg,rgba(233,69,96,.08),rgba(108,92,231,.06),rgba(15,155,142,.05));border:2px solid rgba(240,192,64,.3);border-radius:24px;padding:3rem;position:relative;overflow:hidden}.conclusion-card::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:conic-gradient(from 45deg,transparent,rgba(233,69,96,.03),transparent,rgba(108,92,231,.03),transparent)}.conclusion-card>*{position:relative;z-index:1}
+        .search-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(10,10,26,.95);backdrop-filter:blur(20px);z-index:10000;display:none;align-items:flex-start;justify-content:center;padding-top:15vh}.search-overlay.active{display:flex}.search-box{width:90%;max-width:600px}.search-box input{width:100%;background:var(--bg-card);border:2px solid var(--accent);color:var(--text-primary);padding:1rem 1.5rem;font-size:1.2rem;border-radius:var(--radius);outline:none}.search-results{margin-top:1rem;max-height:50vh;overflow-y:auto}.search-result-item{padding:.8rem 1.2rem;background:var(--bg-card);border:1px solid var(--border-color);border-radius:var(--radius-sm);margin-bottom:.5rem;cursor:pointer;transition:var(--transition)}.search-result-item:hover{border-color:var(--accent)}
+        .scroll-top-premium{position:fixed;bottom:30px;right:30px;width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#0ea5a5,#6c5ce7,#e94560);color:#fff;border:none;display:flex;align-items:center;justify-content:center;font-size:1.4rem;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(20px) scale(.8);transition:all .5s cubic-bezier(.34,1.56,.64,1);box-shadow:0 4px 25px rgba(14,165,165,.4);z-index:100;overflow:hidden}.scroll-top-premium::before{content:'';position:absolute;inset:-2px;border-radius:50%;background:conic-gradient(from 0deg,#0ea5a5,#6c5ce7,#e94560,#f0c040,#0ea5a5);z-index:-2;animation:rotate-border 3s linear infinite}.scroll-top-premium::after{content:'';position:absolute;inset:2px;border-radius:50%;background:linear-gradient(135deg,#0d1b2a,#1a1a3e);z-index:-1}@keyframes rotate-border{to{transform:rotate(360deg)}}.scroll-top-premium.visible{opacity:1;visibility:visible;transform:translateY(0) scale(1);animation:float-btn 3s ease-in-out infinite}@keyframes float-btn{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.03)}}.scroll-top-premium:hover{animation:none;transform:translateY(-4px) scale(1.12);box-shadow:0 8px 35px rgba(14,165,165,.5),0 0 20px rgba(108,92,231,.3)}.scroll-top-premium:active{transform:translateY(0) scale(.95)}.scroll-top-premium .arrow-icon{position:relative;z-index:1;transition:transform .3s ease}.scroll-top-premium.scrolling .arrow-icon{animation:arrow-pulse .4s ease-in-out infinite}@keyframes arrow-pulse{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}.scroll-top-premium .ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.25);transform:scale(0);animation:ripple-out .6s ease-out forwards;z-index:1}@keyframes ripple-out{to{transform:scale(4);opacity:0}}.scroll-progress-ring{position:fixed;bottom:22px;right:22px;width:76px;height:76px;z-index:99;opacity:0;visibility:hidden;transition:all .5s cubic-bezier(.34,1.56,.64,1);transform:scale(.8);pointer-events:none}.scroll-progress-ring.visible{opacity:1;visibility:visible;transform:scale(1)}.scroll-progress-ring circle{transition:stroke-dashoffset .25s ease}
+        footer{background:var(--primary);border-top:1px solid var(--glass-border);padding:3rem 0;margin-top:4rem}
+        .fade-in{opacity:0;transform:translateY(30px);transition:opacity .6s ease,transform .6s ease}.fade-in.visible{opacity:1;transform:translateY(0)}
+        @media(max-width:992px){.toc-sidebar{display:none}.hero-stats{flex-wrap:wrap;gap:1rem}}@media(max-width:768px){.card-glass{padding:1.2rem}.module-header{flex-direction:column;align-items:flex-start}.hero-stats{justify-content:center}.pause-modal{padding:2rem}}
+        @media print{.navbar-custom,.toc-sidebar,.scroll-top-premium,.scroll-progress-ring,.progress-global,.search-overlay,.pause-modal-overlay{display:none!important}body{background:#fff;color:#333}.card-glass{border:1px solid #ddd;background:#f9f9f9}.hero{min-height:auto;padding:2rem 0}}
+    </style>
+</head>
+<body>
+<div class="progress-global" id="progressGlobal"></div>
+<div class="bg-particles"></div>
+<div class="bg-grid"></div>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand navbar-brand-custom" href="#hero"><i class="bi bi-mortarboard-fill" style="color:var(--accent)"></i> MODE <span>83</span></a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navContent"><i class="bi bi-list" style="color:var(--text-primary);font-size:1.5rem"></i></button>
+        <div class="collapse navbar-collapse" id="navContent">
+            <ul class="navbar-nav ms-auto gap-1">
+                <li class="nav-item"><a class="nav-link nav-link-custom" href="#toc">Sommaire</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" href="#seq1">Prérequis</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" href="#seq2">Installation</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" href="#seq3">Interface</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" href="#seq4">Widgets</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" href="#seq5">Avancés</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" href="#seq6">Responsive</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" href="#seq7">Exercices</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom" href="#conclusion">Bilan</a></li>
+            </ul>
+            <button class="btn btn-sm ms-2" style="color:var(--accent)" onclick="openSearch()" title="Rechercher (/)"><i class="bi bi-search fs-5"></i></button>
+        </div>
+    </div>
+</nav>
+
+<!-- SIDEBAR TOC DOTS -->
+<div class="toc-sidebar" id="tocSidebar">
+    <div class="toc-dot" data-target="hero"><span class="toc-tooltip">Accueil</span></div>
+    <div class="toc-dot" data-target="seq1"><span class="toc-tooltip">1 · Prérequis WP</span></div>
+    <div class="toc-dot" data-target="seq2"><span class="toc-tooltip">2 · Installation</span></div>
+    <div class="toc-dot" data-target="seq3"><span class="toc-tooltip">3 · Interface</span></div>
+    <div class="toc-dot" data-target="seq4"><span class="toc-tooltip">4 · Widgets basiques</span></div>
+    <div class="toc-dot" data-target="seq5"><span class="toc-tooltip">5 · Widgets avancés</span></div>
+    <div class="toc-dot" data-target="seq6"><span class="toc-tooltip">6 · Responsive & Templates</span></div>
+    <div class="toc-dot" data-target="seq7"><span class="toc-tooltip">7 · Exercices CM</span></div>
+    <div class="toc-dot" data-target="conclusion"><span class="toc-tooltip">Conclusion</span></div>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay"><div class="search-box"><input type="text" id="searchInput" placeholder="Rechercher dans le déroulé..." autofocus><div class="search-results" id="searchResults"></div><p class="text-center mt-3" style="color:var(--text-muted);font-size:.85rem">Appuyez sur <kbd>Échap</kbd> pour fermer</p></div></div>
+
+<!-- MODAL PAUSE -->
+<div class="pause-modal-overlay" id="pauseModalOverlay"><div class="pause-modal"><div class="pause-modal-icon" id="pauseModalIcon">☕</div><h2 id="pauseModalTitle">Pause</h2><div class="pause-duration" id="pauseModalDuration">15 minutes</div><div class="pause-time-range" id="pauseModalRange">10h30 → 10h45</div><p style="color:var(--text-muted);margin-top:1rem;position:relative;z-index:1;font-size:.95rem" id="pauseModalMessage">Profitez-en pour vous détendre !</p><button class="close-btn" onclick="closePauseModal()"><i class="bi bi-check-lg"></i> Compris, merci !</button></div></div>
+
+<!-- ══════════════════════ HERO ══════════════════════ -->
+<section class="hero" id="hero">
+    <div class="container"><div class="row align-items-center">
+        <div class="col-lg-8">
+            <div class="hero-badge"><i class="bi bi-journal-bookmark-fill"></i> Déroulé Pédagogique · Elementor & WordPress</div>
+            <h1>Déroulé Pédagogique<br><span class="gradient-text">Elementor & WordPress</span><br>de A à Z</h1>
+            <p class="hero-desc">Journée intensive de formation à la création de sites web professionnels avec Elementor et WordPress. Ce déroulé pédagogique détaille chaque séquence, chaque objectif et chaque activité — de l'installation de LocalWP à la mise en ligne, en passant par tous les widgets et le responsive design.</p>
+            <div class="hero-stats">
+                <div class="hero-stat"><div class="hero-stat-number">8</div><div class="hero-stat-label">Séquences</div></div>
+                <div class="hero-stat"><div class="hero-stat-number">7h</div><div class="hero-stat-label">De formation</div></div>
+                <div class="hero-stat"><div class="hero-stat-number">5+</div><div class="hero-stat-label">Exercices</div></div>
+                <div class="hero-stat"><div class="hero-stat-number">0</div><div class="hero-stat-label">Ligne de code</div></div>
+            </div>
+        </div>
+        <div class="col-lg-4 d-none d-lg-block text-center">
+            <div class="live-clock-widget">
+                <div class="live-clock-label">Heure actuelle</div>
+                <div class="live-clock-display" id="liveClock">--:--:--</div>
+                <div class="next-break-info"><div class="label">Prochaine pause</div><div class="value" id="nextBreakInfo">—</div></div>
+                <div id="breakStatusBadge"></div>
+                <div class="mt-3" style="font-size:.85rem;color:var(--text-muted)"><i class="bi bi-bell-fill" style="color:var(--gold)"></i> Alertes sonores automatiques</div>
+                <button class="btn btn-sm mt-2" style="background:rgba(233,69,96,.15);color:var(--accent-light);border:1px solid rgba(233,69,96,.3);font-size:.8rem" onclick="testPauseAlert()"><i class="bi bi-volume-up-fill"></i> Tester le son</button>
+            </div>
+        </div>
+    </div></div>
+</section>
+
+<!-- ══════════════════════ INTRODUCTION ══════════════════════ -->
+<section class="module-section" id="intro"><div class="container"><div class="card-glass fade-in">
+    <h4><i class="bi bi-stars"></i> Introduction — Maîtrisez Elementor & WordPress sans coder</h4>
+    <p style="font-size:1.15rem;color:var(--text-secondary)">Bienvenue dans cette journée de formation dédiée à <strong style="color:var(--accent-light)">Elementor & WordPress</strong> ! Aujourd'hui, vous allez apprendre à créer des sites web professionnels complets, <strong style="color:var(--teal-light)">sans écrire une seule ligne de code</strong>. Grâce à l'éditeur visuel drag & drop d'Elementor, vous construirez des pages dignes d'une agence web.</p>
+    <p style="font-size:1.1rem;color:var(--text-secondary);margin-top:1rem">En tant que Community Manager, maîtriser WordPress et Elementor est un atout majeur : vous pourrez créer des landing pages pour vos campagnes, des pages portfolio, des formulaires de contact, et publier vos contenus de manière autonome sans dépendre d'un développeur.</p>
+    <div class="info-box tip" style="margin-top:1.5rem"><i class="bi bi-lightbulb-fill"></i><div><strong style="color:var(--teal-light)">Objectif de la journée :</strong> À l'issue de cette formation, vous serez capable d'installer WordPress en local, configurer Elementor, maîtriser l'interface et tous les widgets, créer des pages responsive professionnelles et les mettre en ligne.</div></div>
+    <div style="margin-top:1.5rem">
+        <h4><i class="bi bi-person-workspace"></i> Informations pratiques</h4>
+        <table class="table-custom">
+            <thead><tr><th>Élément</th><th>Détail</th></tr></thead>
+            <tbody>
+                <tr><td><strong style="color:var(--text-primary)">Intitulé</strong></td><td>Elementor & WordPress de A à Z — Déroulé Pédagogique</td></tr>
+                <tr><td><strong style="color:var(--text-primary)">Centre</strong></td><td>MODE 83 · Draguignan, France</td></tr>
+                <tr><td><strong style="color:var(--text-primary)">Formateur</strong></td><td>Jean-Claude Lugo</td></tr>
+                <tr><td><strong style="color:var(--text-primary)">Durée</strong></td><td>1 journée (7h de formation effective)</td></tr>
+                <tr><td><strong style="color:var(--text-primary)">Horaires</strong></td><td>9h00 — 17h00</td></tr>
+                <tr><td><strong style="color:var(--text-primary)">Public</strong></td><td>Stagiaires en formation Community Manager</td></tr>
+                <tr><td><strong style="color:var(--text-primary)">Prérequis</strong></td><td>Connaissances de base en informatique et navigation web</td></tr>
+                <tr><td><strong style="color:var(--text-primary)">Matériel</strong></td><td>Ordinateur avec droits d'administration, connexion internet</td></tr>
+                <tr><td><strong style="color:var(--text-primary)">Logiciels</strong></td><td>LocalWP (installé en séance), navigateur Chrome ou Firefox</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <div style="margin-top:1.5rem"><h4><i class="bi bi-trophy-fill"></i> Objectifs pédagogiques globaux</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:.8rem">
+        <span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Installer WordPress en local avec LocalWP</span>
+        <span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Configurer WordPress et installer Elementor</span>
+        <span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Maîtriser l'interface d'Elementor</span>
+        <span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Utiliser tous les widgets basiques et avancés</span>
+        <span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Créer des pages responsive professionnelles</span>
+        <span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Gérer les templates et la bibliothèque</span>
+        <span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Appliquer les bonnes pratiques SEO</span>
+        <span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Exporter et mettre en ligne un site</span>
+    </div></div>
+</div></div></section>
+
+<!-- ══════════════════════ SOMMAIRE ══════════════════════ -->
+<section class="module-section" id="toc"><div class="container">
+    <div class="text-center mb-4"><h2><i class="bi bi-journal-text" style="color:var(--accent)"></i> Programme de la Journée</h2><p style="color:var(--text-secondary);font-size:1.1rem">Cliquez sur une séquence pour y accéder · 9h00 → 17h00</p></div>
+    <div class="toc-main">
+        <a href="#accueil-seq" class="toc-card"><div class="toc-icon" style="background:rgba(240,192,64,.15);color:var(--gold)"><i class="bi bi-cup-hot-fill"></i></div><div><h5>Accueil & Introduction</h5><div class="toc-time"><i class="bi bi-clock"></i> 9h00 – 9h20 · 20 min</div></div></a>
+        <a href="#seq1" class="toc-card"><div class="toc-icon" style="background:rgba(233,69,96,.15);color:var(--accent)"><i class="bi bi-gear-fill"></i></div><div><h5>Séq. 1 — Prérequis & Config WordPress</h5><div class="toc-time"><i class="bi bi-clock"></i> 9h20 – 10h00 · 40 min</div></div></a>
+        <a href="#seq2" class="toc-card"><div class="toc-icon" style="background:rgba(108,92,231,.15);color:var(--purple-light)"><i class="bi bi-download"></i></div><div><h5>Séq. 2 — Installation d'Elementor</h5><div class="toc-time"><i class="bi bi-clock"></i> 10h00 – 10h30 · 30 min</div></div></a>
+        <a href="#pause1" class="toc-card" style="border-color:rgba(240,192,64,.3);background:rgba(240,192,64,.04)"><div class="toc-icon" style="background:rgba(240,192,64,.2);color:var(--gold)"><i class="bi bi-cup-fill"></i></div><div><h5>☕ Pause matin</h5><div class="toc-time"><i class="bi bi-clock"></i> 10h30 – 10h45 · 15 min</div></div></a>
+        <a href="#seq3" class="toc-card"><div class="toc-icon" style="background:rgba(15,155,142,.15);color:var(--teal-light)"><i class="bi bi-layout-wtf"></i></div><div><h5>Séq. 3 — L'interface complète d'Elementor</h5><div class="toc-time"><i class="bi bi-clock"></i> 10h45 – 11h45 · 1h</div></div></a>
+        <a href="#seq4" class="toc-card"><div class="toc-icon" style="background:rgba(240,192,64,.15);color:var(--gold)"><i class="bi bi-grid-3x3-gap-fill"></i></div><div><h5>Séq. 4 — Les widgets basiques</h5><div class="toc-time"><i class="bi bi-clock"></i> 11h45 – 12h30 · 45 min</div></div></a>
+        <a href="#pause2" class="toc-card" style="border-color:rgba(240,192,64,.3);background:rgba(240,192,64,.04)"><div class="toc-icon" style="background:rgba(240,192,64,.2);color:var(--gold)"><i class="bi bi-egg-fried"></i></div><div><h5>🍽 Pause déjeuner</h5><div class="toc-time"><i class="bi bi-clock"></i> 12h30 – 13h30 · 1h</div></div></a>
+        <a href="#seq5" class="toc-card"><div class="toc-icon" style="background:rgba(233,69,96,.15);color:var(--accent)"><i class="bi bi-stars"></i></div><div><h5>Séq. 5 — Widgets avancés & dynamiques</h5><div class="toc-time"><i class="bi bi-clock"></i> 13h30 – 14h30 · 1h</div></div></a>
+        <a href="#pause3" class="toc-card" style="border-color:rgba(240,192,64,.3);background:rgba(240,192,64,.04)"><div class="toc-icon" style="background:rgba(240,192,64,.2);color:var(--gold)"><i class="bi bi-cup-fill"></i></div><div><h5>☕ Pause après-midi 1</h5><div class="toc-time"><i class="bi bi-clock"></i> 14h30 – 14h40 · 10 min</div></div></a>
+        <a href="#seq6" class="toc-card"><div class="toc-icon" style="background:rgba(108,92,231,.15);color:var(--purple-light)"><i class="bi bi-phone-fill"></i></div><div><h5>Séq. 6 — Responsive, Templates & SEO</h5><div class="toc-time"><i class="bi bi-clock"></i> 14h40 – 15h30 · 50 min</div></div></a>
+        <a href="#pause4" class="toc-card" style="border-color:rgba(240,192,64,.3);background:rgba(240,192,64,.04)"><div class="toc-icon" style="background:rgba(240,192,64,.2);color:var(--gold)"><i class="bi bi-cup-fill"></i></div><div><h5>☕ Pause après-midi 2</h5><div class="toc-time"><i class="bi bi-clock"></i> 15h30 – 15h40 · 10 min</div></div></a>
+        <a href="#seq7" class="toc-card"><div class="toc-icon" style="background:rgba(15,155,142,.15);color:var(--teal-light)"><i class="bi bi-pencil-square"></i></div><div><h5>Séq. 7 — Exercices pratiques CM & Mise en ligne</h5><div class="toc-time"><i class="bi bi-clock"></i> 15h40 – 16h40 · 1h</div></div></a>
+        <a href="#conclusion" class="toc-card"><div class="toc-icon" style="background:rgba(108,92,231,.15);color:var(--purple-light)"><i class="bi bi-rocket-takeoff-fill"></i></div><div><h5>Conclusion, Quiz & Bilan</h5><div class="toc-time"><i class="bi bi-clock"></i> 16h40 – 17h00 · 20 min</div></div></a>
+    </div>
+</div></section>
+
+<!-- ══════════════════════ ACCUEIL 9h00-9h20 ══════════════════════ -->
+<section class="module-section fade-in" id="accueil-seq"><div class="container">
+    <div class="module-header"><div class="module-number gold"><i class="bi bi-cup-hot-fill"></i></div><div><h2>Accueil & Présentation</h2><p style="color:var(--text-muted);margin:0">9h00 — 9h20 · 20 minutes</p></div></div>
+    <div class="card-glass"><h4><i class="bi bi-emoji-smile-fill"></i> Tour de table & Vérifications techniques</h4>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag interrogative"><i class="bi bi-chat-dots-fill"></i> Interrogative</span><span class="methode-tag active"><i class="bi bi-lightning-fill"></i> Active</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Accueil chaleureux</strong> — Vérification du matériel : chaque stagiaire dispose d'un ordinateur avec droits d'administration, connexion internet fonctionnelle, navigateur Chrome ou Firefox à jour.</li>
+            <li class="step-item"><strong>Tour de table</strong> — Prénom, parcours et expérience éventuelle avec WordPress. Le formateur identifie les niveaux et adapte l'accompagnement.</li>
+            <li class="step-item"><strong>Présentation du programme</strong> — Déroulé de la journée, objectifs pédagogiques, horaires de pauses. Rappel : aujourd'hui, 0 ligne de code !</li>
+        </ol>
+        <div class="info-box info"><i class="bi bi-tools"></i><div><strong>Matériel requis :</strong> Ordinateur (Windows/Mac/Linux) avec droits admin, minimum 4 Go de RAM libre, 5 Go d'espace disque disponible pour LocalWP.</div></div>
+    </div>
+</div></section>
+
+<!-- ══════════════════════ SÉQ 1 — PRÉREQUIS 9h20-10h00 ══════════════════════ -->
+<section class="module-section fade-in" id="seq1"><div class="container">
+    <div class="module-header"><div class="module-number red">1</div><div><h2>Prérequis & Configuration de WordPress</h2><p style="color:var(--text-muted);margin:0">9h20 — 10h00 · 40 minutes · Modules 1 du cours</p></div></div>
+    <div class="card-glass"><h4><i class="bi bi-bullseye"></i> Objectifs pédagogiques</h4><div style="display:flex;flex-wrap:wrap;gap:6px"><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Comprendre l'écosystème WordPress</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Installer LocalWP</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Créer un site WordPress local</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Configurer WordPress (permaliens, thème, nettoyage)</span></div></div>
+    <div class="card-glass"><h4><i class="bi bi-globe2"></i> 9h20 – 9h35 · WordPress : c'est quoi exactement ?</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag expositive"><i class="bi bi-easel-fill"></i> Expositive</span><span class="methode-tag interrogative"><i class="bi bi-chat-dots-fill"></i> Interrogative</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>CMS n°1 mondial</strong> — WordPress propulse 43% du web mondial. Explication CMS vs site codé à la main. Avantages pour un CM : autonomie, rapidité, coût.</li>
+            <li class="step-item"><strong>WordPress.com vs WordPress.org</strong> — La différence fondamentale. Pourquoi on utilise la version auto-hébergée (.org) pour un contrôle total.</li>
+            <li class="step-item"><strong>L'écosystème</strong> — Thèmes, plugins, Elementor. Comment les briques s'assemblent pour créer un site professionnel.</li>
+        </ol>
+    </div>
+    <div class="card-glass"><h4><i class="bi bi-pc-display"></i> 9h35 – 10h00 · Installation de LocalWP & Configuration</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag demonstrative"><i class="bi bi-display-fill"></i> Démonstrative</span><span class="methode-tag active"><i class="bi bi-lightning-fill"></i> Active</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Télécharger LocalWP</strong> — Aller sur localwp.com, télécharger le logiciel adapté (Windows/Mac). Le formateur projette chaque étape.</li>
+            <li class="step-item"><strong>Installer et créer un site</strong> — "Create a new site" → nom "MonSiteCM" → environnement "Preferred" → identifiants admin/admin. Chaque stagiaire suit en temps réel.</li>
+            <li class="step-item"><strong>Configuration essentielle</strong> — Réglages généraux (titre, slogan, langue, fuseau horaire), Permaliens (Nom de l'article), Thème Hello Elementor, Nettoyage (suppression Akismet, Hello Dolly, contenus par défaut).</li>
+        </ol>
+        <div class="info-box warning"><i class="bi bi-exclamation-triangle-fill"></i><div><strong>Point de vigilance :</strong> Si LocalWP demande l'autorisation du pare-feu Windows, les stagiaires doivent cliquer sur "Autoriser l'accès". Le formateur vérifie que chaque stagiaire a le point vert dans LocalWP.</div></div>
+    </div>
+</div></section>
+
+<!-- ══════════════════════ SÉQ 2 — INSTALLATION 10h00-10h30 ══════════════════════ -->
+<section class="module-section fade-in" id="seq2"><div class="container">
+    <div class="module-header"><div class="module-number purple">2</div><div><h2>Installation & Premier lancement d'Elementor</h2><p style="color:var(--text-muted);margin:0">10h00 — 10h30 · 30 minutes · Module 2 du cours</p></div></div>
+    <div class="card-glass"><h4><i class="bi bi-bullseye"></i> Objectifs pédagogiques</h4><div style="display:flex;flex-wrap:wrap;gap:6px"><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Distinguer Elementor gratuit vs Pro</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Installer et activer Elementor</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Lancer l'éditeur Elementor sur une page</span></div></div>
+    <div class="card-glass"><h4><i class="bi bi-arrow-left-right"></i> 10h00 – 10h10 · Elementor gratuit vs Pro</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag expositive"><i class="bi bi-easel-fill"></i> Expositive</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Tableau comparatif</strong> — Présentation des différences : ~40 vs 100+ widgets, 30 vs 300+ templates, Theme Builder, Popup Builder. Conclusion : la version gratuite couvre 90% des besoins d'un CM.</li>
+        </ol>
+    </div>
+    <div class="card-glass"><h4><i class="bi bi-download"></i> 10h10 – 10h25 · Installation pas à pas</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag demonstrative"><i class="bi bi-display-fill"></i> Démonstrative</span><span class="methode-tag active"><i class="bi bi-lightning-fill"></i> Active</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Extensions → Ajouter</strong> — Rechercher "Elementor", vérifier les 5M+ installations, Installer puis Activer. Chaque stagiaire fait la manipulation en temps réel.</li>
+            <li class="step-item"><strong>Premier lancement</strong> — Créer une page "Accueil", cliquer sur "Modifier avec Elementor". Découverte de l'éditeur visuel : l'espace de travail central et le panneau latéral gauche.</li>
+        </ol>
+    </div>
+    <div class="exercice-card"><h4><i class="bi bi-pencil-square"></i> 10h25 – 10h30 · Vérification collective</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag active"><i class="bi bi-lightning-fill"></i> Active</span></div>
+        <p style="color:var(--text-secondary)"><strong style="color:var(--purple-light)">Vérification :</strong> Tour de table rapide. Chaque stagiaire confirme qu'il voit l'éditeur Elementor avec le panneau de widgets à gauche et la zone de travail au centre. Le formateur dépanne les cas problématiques.</p>
+    </div>
+</div></section>
+
+<!-- ══════════════════════ PAUSE 1 — 10h30-10h45 ══════════════════════ -->
+<div id="pause1" class="container"><div class="pause-card fade-in"><div class="pause-icon">☕</div><h4><i class="bi bi-cup-fill"></i> Pause matin</h4><p><strong style="color:var(--gold)">10h30 → 10h45</strong> · 15 minutes de détente</p></div></div>
+
+<!-- ══════════════════════ SÉQ 3 — INTERFACE 10h45-11h45 ══════════════════════ -->
+<section class="module-section fade-in" id="seq3"><div class="container">
+    <div class="module-header"><div class="module-number teal">3</div><div><h2>L'interface complète d'Elementor</h2><p style="color:var(--text-muted);margin:0">10h45 — 11h45 · 1 heure · Module 3 du cours</p></div></div>
+    <div class="card-glass"><h4><i class="bi bi-bullseye"></i> Objectifs pédagogiques</h4><div style="display:flex;flex-wrap:wrap;gap:6px"><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Maîtriser le panneau latéral & les menus</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Comprendre Section → Colonne → Widget</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Utiliser les 3 onglets (Contenu, Style, Avancé)</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Maîtriser Margin vs Padding</span></div></div>
+    <div class="card-glass"><h4><i class="bi bi-layout-sidebar-inset"></i> 10h45 – 11h05 · Le panneau latéral & les catégories de widgets</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag demonstrative"><i class="bi bi-display-fill"></i> Démonstrative</span><span class="methode-tag expositive"><i class="bi bi-easel-fill"></i> Expositive</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Panneau latéral gauche</strong> — Barre de recherche de widgets, catégories (Basique, Général, WordPress), menu hamburger (réglages du site, couleurs, typographie globale).</li>
+            <li class="step-item"><strong>Hiérarchie fondamentale</strong> — Section (le conteneur horizontal) → Colonne (les divisions verticales) → Widget (les éléments de contenu). Analogie de l'étagère IKEA : étagère = section, compartiments = colonnes, objets = widgets.</li>
+        </ol>
+    </div>
+    <div class="card-glass"><h4><i class="bi bi-sliders2-vertical"></i> 11h05 – 11h25 · Les 3 onglets d'édition & la barre du bas</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag demonstrative"><i class="bi bi-display-fill"></i> Démonstrative</span><span class="methode-tag interrogative"><i class="bi bi-chat-dots-fill"></i> Interrogative</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Onglet Contenu</strong> — "Quoi afficher ?" : texte, image, lien, taille. Différent pour chaque widget.</li>
+            <li class="step-item"><strong>Onglet Style</strong> — "Comment ça apparaît ?" : typographie, couleurs, ombres, arrière-plans, bordures.</li>
+            <li class="step-item"><strong>Onglet Avancé</strong> — "Comment ça se comporte ?" : Margin vs Padding (analogie de la boîte), animations, responsive, attributs CSS.</li>
+            <li class="step-item"><strong>Barre d'outils du bas</strong> — Réglages de page, Navigateur, Historique, Mode responsive, Prévisualiser, Publier.</li>
+        </ol>
+        <div class="info-box danger"><i class="bi bi-exclamation-triangle-fill"></i><div><strong>Erreur #1 des débutants — Margin vs Padding :</strong> Margin = espace DEHORS (pousse les autres éléments). Padding = espace DEDANS (agrandit l'élément). Pensez mousse à l'intérieur de la boîte vs espace entre les boîtes.</div></div>
+    </div>
+    <div class="exercice-card"><h4><i class="bi bi-keyboard-fill"></i> 11h25 – 11h45 · Atelier pratique — Raccourcis & Manipulation</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag active"><i class="bi bi-lightning-fill"></i> Active</span></div>
+        <p style="color:var(--text-secondary)"><strong style="color:var(--purple-light)">Consigne :</strong> Chaque stagiaire pratique les raccourcis clavier essentiels et manipule les 3 onglets d'édition.</p>
+        <ul class="checklist">
+            <li>Ajouter une section à 2 colonnes avec un Titre et une Image</li>
+            <li>Modifier le style du titre (taille, couleur, police)</li>
+            <li>Ajouter du padding et du margin à la section</li>
+            <li>Tester <kbd>Ctrl</kbd>+<kbd>Z</kbd>, <kbd>Ctrl</kbd>+<kbd>D</kbd>, <kbd>Ctrl</kbd>+<kbd>S</kbd></li>
+            <li>Ouvrir le Navigateur (<kbd>Ctrl</kbd>+<kbd>I</kbd>) et l'Historique</li>
+        </ul>
+    </div>
+</div></section>
+
+<!-- ══════════════════════ SÉQ 4 — WIDGETS BASIQUES 11h45-12h30 ══════════════════════ -->
+<section class="module-section fade-in" id="seq4"><div class="container">
+    <div class="module-header"><div class="module-number gold">4</div><div><h2>Les Widgets basiques — un par un</h2><p style="color:var(--text-muted);margin:0">11h45 — 12h30 · 45 minutes · Module 4 du cours</p></div></div>
+    <div class="card-glass"><h4><i class="bi bi-bullseye"></i> Objectifs pédagogiques</h4><div style="display:flex;flex-wrap:wrap;gap:6px"><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Maîtriser Titre, Texte, Image, Bouton</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Utiliser Vidéo, Séparateur, Espacement</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Intégrer Google Maps</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Comprendre les bonnes pratiques H1/H2/H3</span></div></div>
+    <div class="card-glass"><h4><i class="bi bi-fonts"></i> 11h45 – 12h05 · Démo en direct : chaque widget expliqué</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag demonstrative"><i class="bi bi-display-fill"></i> Démonstrative</span><span class="methode-tag expositive"><i class="bi bi-easel-fill"></i> Expositive</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Widget Titre</strong> — Balises H1-H6 et SEO (1 seul H1 par page !), typographie complète, alignement.</li>
+            <li class="step-item"><strong>Widget Éditeur de texte</strong> — Éditeur WYSIWYG, paragraphes, mise en forme, colonnes de texte.</li>
+            <li class="step-item"><strong>Widget Image</strong> — Tailles optimales (1920×1080 hero, 800×600 contenu), texte alternatif pour le SEO, effet lightbox.</li>
+            <li class="step-item"><strong>Widget Bouton</strong> — Types (primary, ghost, text), états hover, icônes, CTA irrésistibles pour un CM.</li>
+            <li class="step-item"><strong>Widget Vidéo</strong> — YouTube, Vimeo, auto-hébergé. Image de couverture, lecture automatique, mode paresseux (lazy load).</li>
+            <li class="step-item"><strong>Séparateur, Espacement, Google Maps, Icône</strong> — Présentation rapide et cas d'usage.</li>
+        </ol>
+    </div>
+    <div class="exercice-card"><h4><i class="bi bi-pencil-square"></i> 12h05 – 12h30 · Activité — Construire une section "Hero"</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag active"><i class="bi bi-lightning-fill"></i> Active</span></div>
+        <p style="color:var(--text-secondary)"><strong style="color:var(--purple-light)">Consigne :</strong> Créer une section Hero plein écran pour une agence CM fictive :</p>
+        <ul class="checklist">
+            <li>Section avec arrière-plan image + superposition sombre 60%</li>
+            <li>Titre H1 : "Propulsez votre marque sur les réseaux" — blanc, 48px</li>
+            <li>Sous-titre : description de l'agence — blanc, 18px</li>
+            <li>Bouton CTA : "Demander un devis gratuit" — rouge arrondi</li>
+            <li>Centrer tout verticalement et horizontalement</li>
+        </ul>
+    </div>
+</div></section>
+
+<!-- ══════════════════════ PAUSE 2 — 12h30-13h30 ══════════════════════ -->
+<div id="pause2" class="container"><div class="pause-card fade-in"><div class="pause-icon">🍽</div><h4><i class="bi bi-egg-fried"></i> Pause déjeuner</h4><p><strong style="color:var(--gold)">12h30 → 13h30</strong> · 1 heure · Bon appétit !</p></div></div>
+
+<!-- ══════════════════════ SÉQ 5 — WIDGETS AVANCÉS 13h30-14h30 ══════════════════════ -->
+<section class="module-section fade-in" id="seq5"><div class="container">
+    <div class="module-header"><div class="module-number red">5</div><div><h2>Les Widgets avancés & dynamiques</h2><p style="color:var(--text-muted);margin:0">13h30 — 14h30 · 1 heure · Module 5 du cours</p></div></div>
+    <div class="card-glass"><h4><i class="bi bi-bullseye"></i> Objectifs pédagogiques</h4><div style="display:flex;flex-wrap:wrap;gap:6px"><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Utiliser Image Box, Icon Box</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Créer des compteurs animés</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Intégrer témoignages & icônes sociales</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Maîtriser Onglets, Accordéon, Toggle</span></div></div>
+    <div class="card-glass"><h4><i class="bi bi-card-image"></i> 13h30 – 14h00 · Démonstration des widgets avancés</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag demonstrative"><i class="bi bi-display-fill"></i> Démonstrative</span><span class="methode-tag expositive"><i class="bi bi-easel-fill"></i> Expositive</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Image Box & Icon Box</strong> — Présentation services avec icône + titre + description. Exercice : 3 Icon Box côte à côte (Réseaux sociaux, Création de contenu, Analyse de performance).</li>
+            <li class="step-item"><strong>Compteur (Counter)</strong> — Chiffres animés pour les statistiques. Préfixe "+", suffixe "%", "k". Section "Nos chiffres clés" : +500 clients, 1200 publications, 98%, 5 ans.</li>
+            <li class="step-item"><strong>Témoignage (Testimonial)</strong> — Avis clients avec photo, nom, poste. Conseil CM : placez-en au moins 3 sur la page d'accueil.</li>
+            <li class="step-item"><strong>Onglets, Accordéon, Toggle</strong> — Différences et cas d'usage (tarifs, FAQ, services). Barre de progression et Alerte pour les bannières promotionnelles.</li>
+            <li class="step-item"><strong>Icônes sociales</strong> — Intégration des liens réseaux. Erreur CM : ne PAS les mettre en haut de page ! Placement en footer uniquement.</li>
+            <li class="step-item"><strong>HTML personnalisé & Shortcode</strong> — Intégrer Calendly, Typeform, code embed Instagram/Twitter.</li>
+        </ol>
+    </div>
+    <div class="exercice-card"><h4><i class="bi bi-speedometer2"></i> 14h00 – 14h30 · Activité — Section "Chiffres clés" + FAQ</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag active"><i class="bi bi-lightning-fill"></i> Active</span></div>
+        <ul class="checklist">
+            <li>Créer une section "Nos chiffres" avec 4 compteurs animés</li>
+            <li>Ajouter une section "FAQ" avec 5 Accordéons</li>
+            <li>Intégrer un widget Témoignage avec photo, nom et avis</li>
+            <li>Ajouter les icônes sociales dans le bas de page</li>
+        </ul>
+    </div>
+</div></section>
+
+<!-- ══════════════════════ PAUSE 3 — 14h30-14h40 ══════════════════════ -->
+<div id="pause3" class="container"><div class="pause-card fade-in"><div class="pause-icon">☕</div><h4><i class="bi bi-cup-fill"></i> Pause après-midi</h4><p><strong style="color:var(--gold)">14h30 → 14h40</strong> · 10 minutes de détente</p></div></div>
+
+<!-- ══════════════════════ SÉQ 6 — RESPONSIVE + TEMPLATES + SEO 14h40-15h30 ══════════════════════ -->
+<section class="module-section fade-in" id="seq6"><div class="container">
+    <div class="module-header"><div class="module-number purple">6</div><div><h2>Design Responsive, Templates & SEO</h2><p style="color:var(--text-muted);margin:0">14h40 — 15h30 · 50 minutes · Modules 6, 7 & 9 du cours</p></div></div>
+    <div class="card-glass"><h4><i class="bi bi-bullseye"></i> Objectifs pédagogiques</h4><div style="display:flex;flex-wrap:wrap;gap:6px"><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Adapter les pages pour mobile & tablette</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Utiliser & sauvegarder des templates</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Appliquer les bases du SEO on-page</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Optimiser la performance du site</span></div></div>
+    <div class="card-glass"><h4><i class="bi bi-phone-fill"></i> 14h40 – 15h00 · Le responsive : non-négociable en 2025</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag demonstrative"><i class="bi bi-display-fill"></i> Démonstrative</span><span class="methode-tag expositive"><i class="bi bi-easel-fill"></i> Expositive</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>60% du trafic = mobile</strong> — Pourquoi c'est critique. Google pénalise les sites non-responsive. Les 3 modes : Desktop (1025px+), Tablette (768-1024px), Mobile (767px-).</li>
+            <li class="step-item"><strong>Ajustements courants</strong> — Réduire les titres (48px → 28px), réduire les paddings (80px → 30px), masquer les éléments décoratifs sur mobile, vérifier l'ordre d'empilement des colonnes.</li>
+            <li class="step-item"><strong>Démo en direct</strong> — Le formateur adapte la section Hero créée le matin pour tablette puis mobile. Les stagiaires suivent sur leur machine.</li>
+        </ol>
+        <div class="info-box danger"><i class="bi bi-exclamation-octagon-fill"></i><div><strong>Règle d'or du CM :</strong> Testez TOUJOURS en vue mobile AVANT de publier. Si ça ne marche pas sur mobile, ça ne marche pas du tout.</div></div>
+    </div>
+    <div class="card-glass"><h4><i class="bi bi-collection-fill"></i> 15h00 – 15h15 · Templates, SEO & Performance</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag demonstrative"><i class="bi bi-display-fill"></i> Démonstrative</span><span class="methode-tag expositive"><i class="bi bi-easel-fill"></i> Expositive</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Bibliothèque de templates</strong> — Pages complètes vs blocs individuels. Assembler comme des LEGO. Sauvegarder ses propres modèles, exporter/importer en .json.</li>
+            <li class="step-item"><strong>SEO de base</strong> — 1 seul H1 par page, texte alternatif sur toutes les images, titres de page descriptifs, contenu de qualité (min 300 mots), vitesse de chargement.</li>
+            <li class="step-item"><strong>Performance</strong> — Plugin de cache (WP Super Cache), compression d'images (ShortPixel), optimisation des ressources Elementor, limiter les plugins.</li>
+        </ol>
+    </div>
+    <div class="exercice-card"><h4><i class="bi bi-phone-flip"></i> 15h15 – 15h30 · Activité — Rendre responsive sa page</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag active"><i class="bi bi-lightning-fill"></i> Active</span></div>
+        <ul class="checklist">
+            <li>Basculer en mode Tablette et ajuster les tailles de texte</li>
+            <li>Basculer en mode Mobile et ajuster les paddings</li>
+            <li>Masquer un élément décoratif sur mobile</li>
+            <li>Tester le template depuis la bibliothèque Elementor</li>
+            <li>Vérifier le texte alternatif sur toutes les images</li>
+        </ul>
+    </div>
+</div></section>
+
+<!-- ══════════════════════ PAUSE 4 — 15h30-15h40 ══════════════════════ -->
+<div id="pause4" class="container"><div class="pause-card fade-in"><div class="pause-icon">☕</div><h4><i class="bi bi-cup-fill"></i> Pause après-midi</h4><p><strong style="color:var(--gold)">15h30 → 15h40</strong> · 10 minutes · Dernière ligne droite !</p></div></div>
+
+<!-- ══════════════════════ SÉQ 7 — EXERCICES CM + MISE EN LIGNE 15h40-16h40 ══════════════════════ -->
+<section class="module-section fade-in" id="seq7"><div class="container">
+    <div class="module-header"><div class="module-number teal">7</div><div><h2>Exercices pratiques CM & Mise en ligne</h2><p style="color:var(--text-muted);margin:0">15h40 — 16h40 · 1 heure · Modules 8 & 10 du cours</p></div></div>
+    <div class="card-glass"><h4><i class="bi bi-bullseye"></i> Objectifs pédagogiques</h4><div style="display:flex;flex-wrap:wrap;gap:6px"><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Construire une landing page complète</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Créer un formulaire de contact</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Publier et définir la page d'accueil</span><span class="objectif-badge"><i class="bi bi-check-circle-fill"></i> Comprendre la migration local → en ligne</span></div></div>
+    <div class="exercice-card"><h4><i class="bi bi-rocket-takeoff"></i> 15h40 – 16h15 · Exercice guidé — Landing page d'agence CM</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag active"><i class="bi bi-lightning-fill"></i> Active</span><span class="methode-tag demonstrative"><i class="bi bi-display-fill"></i> Démonstrative</span></div>
+        <p style="color:var(--text-secondary)"><strong style="color:var(--purple-light)">Objectif :</strong> Construire une page d'accueil complète et professionnelle en assemblant toutes les compétences de la journée :</p>
+        <ul class="checklist">
+            <li>Section HERO plein écran (image + titre H1 + CTA)</li>
+            <li>Section SERVICES (3 Icon Box côte à côte)</li>
+            <li>Section CHIFFRES CLÉS (4 compteurs animés, fond sombre)</li>
+            <li>Section TÉMOIGNAGES (3 avis clients)</li>
+            <li>Section FAQ (5 Accordéons)</li>
+            <li>Section CONTACT (formulaire + Google Maps + icônes sociales)</li>
+            <li>Vérification responsive (tablette + mobile)</li>
+        </ul>
+        <div class="info-box tip"><i class="bi bi-lightbulb-fill"></i><div><strong>Le formateur circule</strong> dans la salle, aide individuellement les stagiaires en difficulté et partage les bonnes réalisations au vidéoprojecteur.</div></div>
+    </div>
+    <div class="card-glass"><h4><i class="bi bi-cloud-arrow-up-fill"></i> 16h15 – 16h40 · Publier, page d'accueil & migration</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag demonstrative"><i class="bi bi-display-fill"></i> Démonstrative</span><span class="methode-tag active"><i class="bi bi-lightning-fill"></i> Active</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Publier la page</strong> — Prévisualiser → Publier. Chaque stagiaire publie sa page sur son site local.</li>
+            <li class="step-item"><strong>Définir comme page d'accueil</strong> — Réglages → Lecture → Page statique → sélectionner "Accueil".</li>
+            <li class="step-item"><strong>Créer le menu de navigation</strong> — Apparence → Menus → ajouter les pages, réorganiser, assigner à "Menu principal".</li>
+            <li class="step-item"><strong>Migration vers un hébergeur</strong> — Présentation du plugin "All-in-One WP Migration" : export .wpress en local, import sur l'hébergeur, régénération des permaliens. Limite gratuite ~512 Mo.</li>
+        </ol>
+    </div>
+</div></section>
+
+<!-- ══════════════════════ CONCLUSION 16h40-17h00 ══════════════════════ -->
+<section class="module-section fade-in" id="conclusion"><div class="container">
+    <div class="module-header"><div class="module-number purple"><i class="bi bi-rocket-takeoff-fill"></i></div><div><h2>Conclusion, Quiz & Bilan de la Journée</h2><p style="color:var(--text-muted);margin:0">16h40 — 17h00 · 20 minutes</p></div></div>
+    <div class="card-glass"><h4><i class="bi bi-patch-question-fill"></i> Quiz de fin de formation (5 questions)</h4><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:1rem"><span class="methode-tag interrogative"><i class="bi bi-chat-dots-fill"></i> Interrogative</span></div>
+        <ol class="step-list">
+            <li class="step-item"><strong>Quiz interactif</strong> — 5 questions sur les notions clés : thème recommandé (Hello Elementor), balises H1 (1 seul par page), Margin vs Padding, raccourci responsive (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>M</kbd>), hiérarchie Section → Colonne → Widget.</li>
+            <li class="step-item"><strong>Correction collective</strong> — Le formateur explique chaque bonne réponse, révise les points essentiels.</li>
+        </ol>
+    </div>
+    <!-- CONCLUSION MOTIVANTE -->
+    <div class="conclusion-card fade-in">
+        <div style="text-align:center;margin-bottom:2rem"><span style="font-size:3.5rem">🚀</span><h2 style="color:var(--gold)!important;margin-top:1rem">Vous êtes désormais autonomes sur WordPress & Elementor !</h2></div>
+        <p style="font-size:1.2rem;color:var(--text-secondary);text-align:center;max-width:700px;margin:0 auto 1.5rem">En une seule journée, vous avez parcouru un chemin <strong style="color:var(--accent-light)">impressionnant</strong> — de la page blanche à un site web professionnel complet :</p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:2rem">
+            <span class="objectif-badge" style="font-size:1rem;padding:10px 18px"><i class="bi bi-check-circle-fill"></i> WordPress installé & configuré</span>
+            <span class="objectif-badge" style="font-size:1rem;padding:10px 18px"><i class="bi bi-check-circle-fill"></i> Elementor maîtrisé de A à Z</span>
+            <span class="objectif-badge" style="font-size:1rem;padding:10px 18px"><i class="bi bi-check-circle-fill"></i> Tous les widgets à votre disposition</span>
+            <span class="objectif-badge" style="font-size:1rem;padding:10px 18px"><i class="bi bi-check-circle-fill"></i> Design responsive professionnel</span>
+            <span class="objectif-badge" style="font-size:1rem;padding:10px 18px"><i class="bi bi-check-circle-fill"></i> SEO & performance optimisés</span>
+        </div>
+        <div class="info-box tip" style="max-width:700px;margin:0 auto 1.5rem"><i class="bi bi-star-fill" style="font-size:1.5rem"></i><div style="font-size:1.1rem"><strong style="color:var(--teal-light)">Message du formateur :</strong><br>Vous venez de prouver qu'il n'est pas nécessaire d'être développeur pour créer un site web professionnel. En tant que Community Manager, cette compétence vous rend <strong style="color:var(--gold-light)">infiniment plus polyvalent·e</strong>. Landing pages pour vos campagnes, pages de capture d'e-mails, portfolios, sites vitrine… tout est à votre portée. <strong style="color:var(--accent-light)">Pratiquez, expérimentez, et n'ayez jamais peur de casser</strong> — sur LocalWP, tout est réparable ! <strong style="color:var(--gold)">À vous de jouer !</strong> 💪</div></div>
+        <div style="text-align:center"><p style="font-size:1rem;color:var(--text-muted)"><i class="bi bi-hand-thumbs-up-fill" style="color:var(--gold)"></i> Merci pour votre participation active et votre énergie tout au long de cette journée !</p></div>
+    </div>
+    <div class="card-glass" style="margin-top:2rem"><h4><i class="bi bi-journal-check"></i> Évaluation & Ressources</h4>
+        <ol class="step-list">
+            <li class="step-item"><strong>Questionnaire de satisfaction</strong> — Distribution et remplissage du questionnaire d'évaluation à chaud.</li>
+            <li class="step-item"><strong>Ressources complémentaires</strong> — Remise du cours complet HTML (le support de cours détaillé), liens vers les sites officiels (elementor.com, localwp.com, wordpress.org), outils recommandés (Canva, PageSpeed Insights, ShortPixel).</li>
+            <li class="step-item"><strong>Clôture</strong> — Remerciements, rappel des prochaines étapes de la formation CM.</li>
+        </ol>
+    </div>
+</div></section>
+
+<!-- FOOTER -->
+<footer><div class="container text-center">
+    <div style="margin-bottom:1rem"><span style="font-family:'Playfair Display';font-size:1.5rem;font-weight:800;color:var(--text-primary)">MODE <span style="color:var(--accent)">83</span></span></div>
+    <p style="color:var(--text-muted);font-size:.9rem;margin-bottom:.5rem">Centre de formation numérique · Draguignan, France · Depuis 1990</p>
+    <p style="color:var(--text-muted);font-size:.8rem">Déroulé Pédagogique — Elementor & WordPress de A à Z<br>Formateur : Jean-Claude Lugo</p>
+    <p style="color:var(--text-muted);font-size:.75rem;margin-top:1rem">© 2026 MODE 83 · Tous droits réservés</p>
+</div></footer>
+
+<!-- SCROLL TO TOP -->
+<svg class="scroll-progress-ring" id="scrollRing" viewBox="0 0 76 76"><circle cx="38" cy="38" r="34" fill="none" stroke="rgba(14,165,165,.15)" stroke-width="3"/><circle id="scrollRingProgress" cx="38" cy="38" r="34" fill="none" stroke="url(#ringGrad)" stroke-width="3" stroke-dasharray="213.6" stroke-dashoffset="213.6" stroke-linecap="round" transform="rotate(-90 38 38)"/><defs><linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0ea5a5"/><stop offset="50%" stop-color="#6c5ce7"/><stop offset="100%" stop-color="#e94560"/></linearGradient></defs></svg>
+<button class="scroll-top-premium" id="scrollTopBtn" aria-label="Retour en haut de page"><i class="bi bi-chevron-double-up arrow-icon"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+/* ═══ PAUSES & HORLOGE ═══ */
+const BREAKS=[
+    {id:'pause1',name:'Pause matin',icon:'☕',startH:10,startM:30,endH:10,endM:45,duration:'15 minutes',range:'10h30 → 10h45',msg:'Profitez-en pour vous détendre et prendre un café !'},
+    {id:'pause2',name:'Pause déjeuner',icon:'🍽',startH:12,startM:30,endH:13,endM:30,duration:'1 heure',range:'12h30 → 13h30',msg:'Bon appétit ! Rechargez vos batteries pour l\'après-midi.'},
+    {id:'pause3',name:'Pause après-midi',icon:'☕',startH:14,startM:30,endH:14,endM:40,duration:'10 minutes',range:'14h30 → 14h40',msg:'Courte pause pour recharger les batteries !'},
+    {id:'pause4',name:'Pause après-midi',icon:'☕',startH:15,startM:30,endH:15,endM:40,duration:'10 minutes',range:'15h30 → 15h40',msg:'Dernière pause avant le sprint final. On tient le cap !'}
+];
+let triggeredBreaks=new Set(),audioCtx=null;
+function getAudioCtx(){if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();return audioCtx}
+function playBreakAlert(){const ctx=getAudioCtx(),now=ctx.currentTime,master=ctx.createGain();master.gain.setValueAtTime(.6,now);master.connect(ctx.destination);[523.25,659.25,783.99].forEach((f,i)=>{const d=i*.2,o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(f,now+d);g.gain.setValueAtTime(0,now);g.gain.linearRampToValueAtTime(.5,now+d+.02);g.gain.exponentialRampToValueAtTime(.01,now+d+1.5);o.connect(g).connect(master);o.start(now+d);o.stop(now+d+1.5);const o2=ctx.createOscillator(),g2=ctx.createGain();o2.type='sine';o2.frequency.setValueAtTime(f*2,now+d);g2.gain.setValueAtTime(0,now);g2.gain.linearRampToValueAtTime(.15,now+d+.02);g2.gain.exponentialRampToValueAtTime(.01,now+d+1);o2.connect(g2).connect(master);o2.start(now+d);o2.stop(now+d+1)});[783.99,987.77,1318.5].forEach((f,i)=>{const d=1+i*.15,o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(f,now+d);g.gain.setValueAtTime(0,now);g.gain.linearRampToValueAtTime(.45,now+d+.02);g.gain.exponentialRampToValueAtTime(.01,now+d+2);o.connect(g).connect(master);o.start(now+d);o.stop(now+d+2)})}
+function openPauseModal(b){document.getElementById('pauseModalIcon').textContent=b.icon;document.getElementById('pauseModalTitle').textContent=b.name;document.getElementById('pauseModalDuration').textContent=b.duration;document.getElementById('pauseModalRange').textContent=b.range;document.getElementById('pauseModalMessage').textContent=b.msg;document.getElementById('pauseModalOverlay').classList.add('active')}
+function closePauseModal(){document.getElementById('pauseModalOverlay').classList.remove('active')}
+function testPauseAlert(){playBreakAlert();openPauseModal({icon:'🔔',name:'Test d\'alerte',duration:'Son testé avec succès !',range:'Fonctionnement normal',msg:'Le son et la modale fonctionnent correctement. Les alertes se déclencheront automatiquement aux heures de pause.'})}
+document.getElementById('pauseModalOverlay').addEventListener('click',function(e){if(e.target===this)closePauseModal()});
+function updateClock(){const now=new Date(),h=now.getHours().toString().padStart(2,'0'),m=now.getMinutes().toString().padStart(2,'0'),s=now.getSeconds().toString().padStart(2,'0');document.getElementById('liveClock').textContent=`${h}:${m}:${s}`;const cm=now.getHours()*60+now.getMinutes();BREAKS.forEach(b=>{const bs=b.startH*60+b.startM;if(cm===bs&&now.getSeconds()<5&&!triggeredBreaks.has(b.id)){triggeredBreaks.add(b.id);playBreakAlert();setTimeout(()=>openPauseModal(b),500)}});let nb=null;for(const b of BREAKS){const bs=b.startH*60+b.startM,be=b.endH*60+b.endM;if(cm<bs){nb=b;break}if(cm>=bs&&cm<be){document.getElementById('nextBreakInfo').textContent=`${b.name} (en cours)`;document.getElementById('breakStatusBadge').innerHTML='<span class="break-status active-brk"><i class="bi bi-clock-fill"></i> En pause</span>';return}}if(nb){const bs=nb.startH*60+nb.startM,d=bs-cm,dh=Math.floor(d/60),dm=d%60,ts=dh>0?`${dh}h${dm.toString().padStart(2,'0')}`:`${dm} min`;document.getElementById('nextBreakInfo').textContent=`${nb.name} dans ${ts}`;document.getElementById('breakStatusBadge').innerHTML=`<span class="break-status upcoming"><i class="bi bi-bell-fill"></i> Prochaine : ${nb.range.split('→')[0].trim()}</span>`}else{document.getElementById('nextBreakInfo').textContent='Aucune pause restante';document.getElementById('breakStatusBadge').innerHTML='<span class="break-status ended"><i class="bi bi-check-circle-fill"></i> Journée terminée</span>'}}
+setInterval(updateClock,1000);updateClock();
+/* ═══ PROGRESS BAR ═══ */
+function updateProgressBar(){const s=window.scrollY,d=document.documentElement.scrollHeight-window.innerHeight;document.getElementById('progressGlobal').style.width=(s/d)*100+'%'}
+/* ═══ NAVBAR ═══ */
+function handleNavScroll(){const n=document.getElementById('mainNav');window.scrollY>50?n.classList.add('scrolled'):n.classList.remove('scrolled')}
+/* ═══ SCROLL TOP ELEVATOR ═══ */
+function playDepartureSound(){const c=getAudioCtx(),n=c.currentTime,o=c.createOscillator(),g=c.createGain();o.type='sawtooth';o.frequency.setValueAtTime(80,n);o.frequency.exponentialRampToValueAtTime(350,n+.35);o.frequency.exponentialRampToValueAtTime(200,n+.6);g.gain.setValueAtTime(.35,n);g.gain.exponentialRampToValueAtTime(.01,n+.7);o.connect(g).connect(c.destination);o.start(n);o.stop(n+.7);const bs=c.sampleRate*.6,nb=c.createBuffer(1,bs,c.sampleRate),d=nb.getChannelData(0);for(let i=0;i<bs;i++)d[i]=(Math.random()*2-1)*.3;const ns=c.createBufferSource();ns.buffer=nb;const ng=c.createGain(),nf=c.createBiquadFilter();nf.type='bandpass';nf.frequency.setValueAtTime(800,n);nf.frequency.exponentialRampToValueAtTime(2500,n+.3);nf.Q.value=1.5;ng.gain.setValueAtTime(.25,n);ng.gain.exponentialRampToValueAtTime(.01,n+.6);ns.connect(nf).connect(ng).connect(c.destination);ns.start(n);ns.stop(n+.6);const o2=c.createOscillator(),g2=c.createGain();o2.type='square';o2.frequency.setValueAtTime(600,n);o2.frequency.exponentialRampToValueAtTime(100,n+.08);g2.gain.setValueAtTime(.4,n);g2.gain.exponentialRampToValueAtTime(.01,n+.1);o2.connect(g2).connect(c.destination);o2.start(n);o2.stop(n+.12)}
+function playArrivalSound(){const c=getAudioCtx(),n=c.currentTime;[[1318.5,.45,1.5],[2637,.2,1],[659.25,.18,1.2]].forEach(([f,v,d])=>{const o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.setValueAtTime(f,n);g.gain.setValueAtTime(v,n);g.gain.exponentialRampToValueAtTime(.01,n+d);o.connect(g).connect(c.destination);o.start(n);o.stop(n+d)});setTimeout(()=>{const n2=c.currentTime;[[1567.98,.4,1.3],[3135.96,.15,.8]].forEach(([f,v,d])=>{const o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.setValueAtTime(f,n2);g.gain.setValueAtTime(v,n2);g.gain.exponentialRampToValueAtTime(.01,n2+d);o.connect(g).connect(c.destination);o.start(n2);o.stop(n2+d)})},250)}
+let isES=false,eRaf=null,aSP=false;
+function handleScrollTop(){const b=document.getElementById('scrollTopBtn'),r=document.getElementById('scrollRing'),rp=document.getElementById('scrollRingProgress'),ci=2*Math.PI*34;window.scrollY>500?(b.classList.add('visible'),r.classList.add('visible')):(b.classList.remove('visible'),r.classList.remove('visible'));const dh=document.documentElement.scrollHeight-window.innerHeight,sp=dh>0?window.scrollY/dh:0;rp.style.strokeDashoffset=ci-(sp*ci);if(isES&&window.scrollY<=2){isES=false;b.classList.remove('scrolling');if(!aSP){aSP=true;playArrivalSound()}b.style.boxShadow='0 0 40px rgba(14,165,165,.8),0 0 80px rgba(108,92,231,.4)';setTimeout(()=>{b.style.boxShadow=''},1000)}}
+function elevatorScrollToTop(){if(isES||window.scrollY<=2)return;isES=true;aSP=false;const b=document.getElementById('scrollTopBtn'),rp=document.createElement('span');rp.className='ripple';rp.style.width=rp.style.height='60px';rp.style.left='0px';rp.style.top='0px';b.appendChild(rp);setTimeout(()=>rp.remove(),600);playDepartureSound();document.documentElement.style.scrollBehavior='auto';b.classList.add('scrolling');const sY=window.scrollY,dur=Math.min(900,Math.max(450,sY*.12)),sT=performance.now();function ease(t){return t===1?1:1-Math.pow(2,-12*t)}function anim(ct){const el=ct-sT,p=Math.min(el/dur,1);window.scrollTo(0,sY*(1-ease(p)));if(p<1)eRaf=requestAnimationFrame(anim);else{window.scrollTo(0,0);setTimeout(()=>{if(!aSP&&window.scrollY<=2){aSP=true;isES=false;b.classList.remove('scrolling');playArrivalSound();b.style.boxShadow='0 0 40px rgba(14,165,165,.8),0 0 80px rgba(108,92,231,.4)';setTimeout(()=>{b.style.boxShadow=''},1000)}document.documentElement.style.scrollBehavior='smooth'},50)}}eRaf=requestAnimationFrame(anim)}
+document.getElementById('scrollTopBtn').addEventListener('click',elevatorScrollToTop);
+/* ═══ TOC DOTS ═══ */
+function updateTocDots(){const dots=document.querySelectorAll('.toc-dot'),secs=[];dots.forEach(d=>{const t=document.getElementById(d.dataset.target);if(t)secs.push({dot:d,target:t})});let cur=secs[0];secs.forEach(s=>{if(window.scrollY>=s.target.offsetTop-200)cur=s});dots.forEach(d=>d.classList.remove('active'));if(cur)cur.dot.classList.add('active')}
+document.querySelectorAll('.toc-dot').forEach(d=>{d.addEventListener('click',()=>{const t=document.getElementById(d.dataset.target);if(t)t.scrollIntoView({behavior:'smooth'})})});
+/* ═══ FADE IN ═══ */
+function handleFadeIn(){document.querySelectorAll('.fade-in').forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight-100)el.classList.add('visible')})}
+/* ═══ ACTIVE NAV ═══ */
+function updateActiveNav(){const nl=document.querySelectorAll('.nav-link-custom'),sp=window.scrollY+150;nl.forEach(l=>{const h=l.getAttribute('href');if(!h||!h.startsWith('#'))return;const s=document.querySelector(h);if(!s)return;if(sp>=s.offsetTop&&sp<s.offsetTop+s.offsetHeight){nl.forEach(x=>x.classList.remove('active'));l.classList.add('active')}})}
+/* ═══ SEARCH ═══ */
+function openSearch(){document.getElementById('searchOverlay').classList.add('active');setTimeout(()=>document.getElementById('searchInput').focus(),100)}
+function closeSearch(){document.getElementById('searchOverlay').classList.remove('active');document.getElementById('searchInput').value='';document.getElementById('searchResults').innerHTML=''}
+document.getElementById('searchOverlay').addEventListener('click',function(e){if(e.target===this)closeSearch()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeSearch();closePauseModal()}if(e.key==='/'&&!document.getElementById('searchOverlay').classList.contains('active')&&!document.getElementById('pauseModalOverlay').classList.contains('active')){e.preventDefault();openSearch()}});
+document.getElementById('searchInput').addEventListener('input',function(e){const q=e.target.value.toLowerCase().trim(),r=document.getElementById('searchResults');r.innerHTML='';if(q.length<2)return;const secs=document.querySelectorAll('.card-glass,.exercice-card,.pause-card'),m=[];secs.forEach(s=>{if(s.textContent.toLowerCase().includes(q)){const h=s.querySelector('h4');m.push({title:h?h.textContent:'Section',element:s})}});if(!m.length){r.innerHTML='<p style="color:var(--text-muted);text-align:center;padding:1rem">Aucun résultat trouvé</p>';return}m.slice(0,8).forEach(mt=>{const i=document.createElement('div');i.className='search-result-item';i.innerHTML=`<strong style="color:var(--accent-light)">${mt.title}</strong>`;i.addEventListener('click',()=>{closeSearch();mt.element.scrollIntoView({behavior:'smooth',block:'center'});mt.element.style.boxShadow='0 0 0 2px var(--accent)';setTimeout(()=>mt.element.style.boxShadow='',3000)});r.appendChild(i)})});
+/* ═══ CHECKLIST ═══ */
+document.querySelectorAll('.checklist li').forEach(i=>{i.addEventListener('click',()=>i.classList.toggle('checked'))});
+/* ═══ SCROLL LISTENER ═══ */
+let ticking=false;window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(()=>{updateProgressBar();handleNavScroll();handleScrollTop();updateTocDots();handleFadeIn();updateActiveNav();ticking=false});ticking=true}});handleFadeIn();updateTocDots();
+/* ═══ SMOOTH SCROLL ═══ */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',function(e){e.preventDefault();const t=document.querySelector(this.getAttribute('href'));if(t){t.scrollIntoView({behavior:'smooth'});const nc=document.getElementById('navContent');if(nc.classList.contains('show'))new bootstrap.Collapse(nc).hide()}})});
+</script>
+</body>
+</html>
